@@ -22,6 +22,7 @@ const SCHOOL = {
 const NAV = [
   ["index.html", "Home"],
   ["about.html", "About"],
+  ["founder.html", "Founder"],
   ["academics.html", "Academics"],
   ["admissions.html", "Admissions"],
   ["student-life.html", "Student Life"],
@@ -106,6 +107,7 @@ function renderFooter() {
           <h4>Explore</h4>
           <ul>
             <li><a href="about.html">About Us</a></li>
+            <li><a href="founder.html">Our Founder</a></li>
             <li><a href="academics.html">Academics</a></li>
             <li><a href="student-life.html">Student Life</a></li>
             <li><a href="gallery.html">Gallery</a></li>

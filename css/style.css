@@ -409,3 +409,22 @@ img.brand__crest { border-radius: 50%; background: #fff; object-fit: contain; pa
 .header img.brand__crest { width: 66px; height: 66px; }
 .footer img.brand__crest { width: 84px; height: 84px; }
 @media (max-width: 560px) { .header img.brand__crest { width: 54px; height: 54px; } }
+
+/* ---------- Founder page ---------- */
+.founder-intro { display: grid; grid-template-columns: 380px 1fr; gap: 64px; align-items: center; }
+.founder-portrait { margin: 0; text-align: center; }
+.founder-portrait__frame { background: linear-gradient(160deg, var(--gold-light), var(--gold)); padding: 14px; border-radius: 50% / 46%; box-shadow: var(--shadow-lg); }
+.founder-portrait__frame img { width: 100%; height: auto; border-radius: 50% / 46%; background: var(--cream); }
+.founder-portrait figcaption { margin-top: 18px; font-family: var(--font-head); font-size: 1.15rem; color: var(--maroon-dark); font-weight: 700; }
+.founder-portrait figcaption span { font-family: var(--font-body); font-size: .9rem; color: var(--muted); font-weight: 500; letter-spacing: .1em; }
+.founder-facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 26px; }
+.founder-facts div { background: var(--white); border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: 10px; padding: 14px 16px; }
+.founder-facts span { display: block; font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); }
+.founder-facts strong { display: block; font-family: var(--font-head); font-size: 1.15rem; color: var(--maroon-dark); }
+.founder-facts em { font-style: normal; font-size: .88rem; color: var(--muted); }
+.founder-credit { text-align: center; font-size: .82rem; color: var(--muted); margin-top: 22px; }
+@media (max-width: 860px) {
+  .founder-intro { grid-template-columns: 1fr; gap: 40px; }
+  .founder-portrait { max-width: 300px; margin: 0 auto; }
+}
+@media (max-width: 420px) { .founder-facts { grid-template-columns: 1fr; } }
